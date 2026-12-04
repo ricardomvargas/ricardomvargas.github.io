@@ -1,0 +1,46 @@
+/* Privacy policy page. Mobile first. */
+
+.policy__updated {
+  margin-top: var(--space-3);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.policy {
+  display: grid;
+  gap: var(--space-5);
+  line-height: 1.7;
+}
+
+.policy__section > * + * {
+  margin-top: var(--space-2);
+}
+
+.policy__title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+.policy__subtitle {
+  margin-top: var(--space-3);
+  color: var(--color-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.policy__section ul {
+  padding-left: 1.25em;
+}
+
+.policy__section li + li {
+  margin-top: var(--space-1);
+}
+
+.policy a {
+  color: var(--color-accent-text);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,95 @@
+/* Cards and card grid (guidelines 6.5). 1 → 2 → 3 columns. */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4) calc(var(--gutter) * 2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.card__media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--color-surface);
+}
+
+.card--person .card__media {
+  aspect-ratio: 4 / 5;
+}
+
+.card--square .card__media {
+  aspect-ratio: 1 / 1;
+}
+
+.card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.card__title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.card__meta {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.card__text {
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.card__link {
+  margin-top: auto;
+}
+
+/* Small people cards (e.g. leadership): 2 columns even on phones. */
+.card-grid--people {
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3) var(--gutter);
+}
+
+.card-grid--people .card__title {
+  font-size: var(--text-base);
+}
+
+@media (min-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-grid--people {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 980px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .card-grid--four {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .card-grid--people {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

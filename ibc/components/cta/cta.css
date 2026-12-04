@@ -1,0 +1,21 @@
+/* Closing call to action: label, title, short text and a button.
+   Left-aligned on phones, centered from md. */
+.cta {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+}
+
+.cta__text {
+  max-width: 65ch;
+  margin-bottom: var(--space-2);
+  font-size: var(--text-lg);
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .cta {
+    justify-items: center;
+    text-align: center;
+  }
+}

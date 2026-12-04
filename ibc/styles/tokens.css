@@ -1,0 +1,97 @@
+/* Design tokens: see docs/design-guidelines.md, section 4. */
+:root {
+  /* brand palette (media team) */
+  --ibc-black: #000000;
+  --ibc-charcoal: #4a4944;
+  --ibc-navy: #0b2e72;
+  --ibc-teal-grey: #678b8b;
+  --ibc-blue-grey: #94a2bc;
+  --ibc-light-grey: #cdcdcd;
+  --ibc-white: #ffffff;
+  --ibc-lime: #cfdf63;
+  --ibc-olive: #566419;
+  --ibc-mustard: #ddae22;
+  --ibc-orange: #c46c2d;
+  --ibc-rust: #732518;
+  --ibc-plum: #660d51;
+
+  /* semantic color */
+  --color-bg: var(--ibc-white);
+  --color-surface: #f5f4f2;
+  --color-border: var(--ibc-light-grey);
+  --color-text: var(--ibc-charcoal);
+  --color-heading: var(--ibc-black);
+  --color-muted: #6b6a65;
+  --color-dark: var(--ibc-charcoal);
+  --color-on-dark: var(--ibc-white);
+  --color-accent: var(--ibc-orange);
+  --color-accent-text: #a3531c;
+  --color-accent-on-dark: var(--ibc-lime);
+  --color-action: #a3531c;               /* call-to-action buttons; white text 5.5:1 */
+  --color-action-hover: #87441a;
+  --color-overlay: rgba(0, 0, 0, 0.4);
+
+  /* type */
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.375rem, 1.5vw + 1rem, 1.75rem);
+  --text-2xl: clamp(1.75rem, 3vw + 1rem, 2.75rem);
+  --text-hero: clamp(2rem, 5vw + 1rem, 3.5rem);
+  --tracking-meta: 0.012em;
+  --tracking-label: 0.1em;
+
+  /* spacing */
+  --space-1: 6px;
+  --space-2: 12px;
+  --space-3: 24px;
+  --space-4: 36px;
+  --space-5: 48px;
+  --space-6: 60px;
+  --space-7: 96px;
+
+  /* layout (mobile base, grows with breakpoints below) */
+  --container-max: 1014px;
+  --container-pad: 16px;
+  --gutter: 12px;
+  --header-height: 76px;
+  --section-space: var(--space-6);
+
+  /* motion */
+  --ease-out: cubic-bezier(0.19, 1, 0.22, 1);
+  --duration: 400ms;
+}
+
+@media (min-width: 480px) {
+  :root {
+    --container-pad: 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --container-pad: 48px;
+  }
+}
+
+@media (min-width: 980px) {
+  :root {
+    --header-height: 84px;
+    --section-space: var(--space-7);
+  }
+}
+
+@media (min-width: 1270px) {
+  :root {
+    --gutter: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration: 0ms;
+  }
+}

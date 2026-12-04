@@ -1,0 +1,193 @@
+/* Dark side drawer (guidelines 6.3). The main menu below 980px. */
+.nav-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  visibility: hidden;
+  transition: visibility var(--duration);
+}
+
+/* Visible at once when opening (so focus can move in); hidden after the slide-out. */
+.nav-drawer--open {
+  visibility: visible;
+  transition: visibility 0s;
+}
+
+.nav-drawer__backdrop {
+  position: absolute;
+  inset: 0;
+  background: var(--color-overlay);
+  opacity: 0;
+  transition: opacity var(--duration) var(--ease-out);
+}
+
+.nav-drawer--open .nav-drawer__backdrop {
+  opacity: 1;
+}
+
+.nav-drawer__panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--color-dark);
+  color: var(--color-on-dark);
+  transform: translateX(100%);
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.nav-drawer--open .nav-drawer__panel {
+  transform: none;
+}
+
+.nav-drawer__top {
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--space-1) var(--space-1) 0;
+}
+
+.nav-drawer__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.nav-drawer__close-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.nav-drawer__group {
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.nav-drawer__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-drawer__link,
+.nav-drawer__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  color: var(--color-on-dark);
+  font-size: var(--text-lg);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-drawer__summary {
+  list-style: none;
+}
+
+.nav-drawer__summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-drawer__summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-right: 4px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.nav-drawer__details[open] > .nav-drawer__summary::after {
+  transform: rotate(-135deg);
+}
+
+.nav-drawer__sublist {
+  margin: 0 0 var(--space-2);
+  padding: 0 0 0 var(--space-2);
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  list-style: none;
+}
+
+.nav-drawer__sublink {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  padding-block: var(--space-1);
+  color: var(--color-on-dark);
+  font-size: var(--text-base);
+  text-decoration: none;
+}
+
+.nav-drawer__sublink-description {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: var(--text-xs);
+}
+
+.nav-drawer__label {
+  margin-bottom: var(--space-2);
+  color: var(--color-accent-on-dark);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.nav-drawer__info {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.nav-drawer__info a {
+  color: var(--color-on-dark);
+}
+
+.nav-drawer__social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-drawer__social-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-on-dark);
+  font-size: var(--text-sm);
+}
+
+.nav-drawer :focus-visible {
+  outline-color: var(--color-accent-on-dark);
+}
+
+@media (min-width: 480px) {
+  .nav-drawer__panel {
+    width: 320px;
+  }
+}
+
+@media (hover: hover) {
+  .nav-drawer__link:hover,
+  .nav-drawer__summary:hover,
+  .nav-drawer__sublink:hover {
+    color: var(--color-accent-on-dark);
+  }
+}

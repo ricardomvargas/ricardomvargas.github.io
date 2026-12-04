@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ministries — International Baptist Church Eindhoven</title>
+    <meta
+      name="description"
+      content="Ministries at International Baptist Church Eindhoven: men, women, home groups, children, Cross Life youth and serving teams."
+    />
+
+    <link rel="preload" href="../fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/archivo-expanded-800-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles/fonts.css" />
+    <link rel="stylesheet" href="../styles/tokens.css" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../components/section/section.css" />
+    <link rel="stylesheet" href="../components/button/button.css" />
+    <link rel="stylesheet" href="../components/site-header/site-header.css" />
+    <link rel="stylesheet" href="../components/nav-dropdown/nav-dropdown.css" />
+    <link rel="stylesheet" href="../components/nav-drawer/nav-drawer.css" />
+    <link rel="stylesheet" href="../components/card/card.css" />
+    <link rel="stylesheet" href="../components/anchor-nav/anchor-nav.css" />
+    <link rel="stylesheet" href="../components/schedule/schedule.css" />
+    <link rel="stylesheet" href="../components/feature/feature.css" />
+    <link rel="stylesheet" href="../components/quote/quote.css" />
+    <link rel="stylesheet" href="../components/page-header/page-header.css" />
+    <link rel="stylesheet" href="../components/prose/prose.css" />
+    <link rel="stylesheet" href="../components/form-field/form-field.css" />
+    <link rel="stylesheet" href="../components/site-footer/site-footer.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script type="module" src="../components/site-header/site-header.js"></script>
+    <script type="module" src="../components/nav-drawer/nav-drawer.js"></script>
+    <script type="module" src="../components/site-footer/site-footer.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Site header -->
+    <header class="site-header">
+      <div class="site-header__bar">
+        <a class="site-header__logo" href="/home/" aria-label="IBC Eindhoven home">
+          <img
+            class="site-header__logo-image"
+            src="../images/logo-black.png"
+            alt=""
+            width="555"
+            height="199"
+          />
+          <span class="site-header__logo-text" aria-hidden="true">IBC Eindhoven</span>
+        </a>
+
+        <nav class="site-header__nav" aria-label="Main">
+          <ul class="site-header__list">
+            <li class="site-header__item"><a class="site-header__link" href="/about/">About</a></li>
+            <li class="site-header__item"><a class="site-header__link" href="/statement-of-faith/">Statement of Faith</a></li>
+            <li class="site-header__item"><a class="site-header__link site-header__link--active" href="/ministries/" aria-current="page">Ministries</a></li>
+            <li class="site-header__item"><a class="site-header__link" href="/give/">Give</a></li>
+            <li class="site-header__item">
+              <button
+                class="site-header__link"
+                type="button"
+                aria-expanded="false"
+                aria-controls="dropdown-more"
+                data-dropdown-trigger
+              >
+                More <span class="site-header__chevron" aria-hidden="true"></span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-header__actions">
+          <button
+            class="site-header__menu-button"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-drawer"
+            data-drawer-open
+          >
+            <svg class="site-header__menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.6" fill="none" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dropdown: More -->
+      <div class="nav-dropdown" id="dropdown-more">
+        <div class="container">
+          <ul class="nav-dropdown__list">
+            <li>
+              <a class="nav-dropdown__link" href="/christianity-explored/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">CE</span>
+                <span>
+                  <span class="nav-dropdown__title">Christianity Explored</span>
+                  <span class="nav-dropdown__description">A course for anyone exploring the faith</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-dropdown__link" href="/translations/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">Tr</span>
+                <span>
+                  <span class="nav-dropdown__title">Translations</span>
+                  <span class="nav-dropdown__description">Live service translation in 5 languages</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-dropdown__link" href="/missions/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">Mi</span>
+                <span>
+                  <span class="nav-dropdown__title">Missions</span>
+                  <span class="nav-dropdown__description">The missionaries we support</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-dropdown__link" href="/privacy-policy/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">Pr</span>
+                <span>
+                  <span class="nav-dropdown__title">Privacy Policy</span>
+                  <span class="nav-dropdown__description">How we handle your personal data</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-header__backdrop"></div>
+    </header>
+
+    <!-- Side drawer -->
+    <div class="nav-drawer" id="nav-drawer">
+      <div class="nav-drawer__backdrop"></div>
+      <div class="nav-drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="nav-drawer__top">
+          <button class="nav-drawer__close" type="button" aria-label="Close menu">
+            <svg class="nav-drawer__close-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6" fill="none" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="nav-drawer__group" aria-label="Main">
+          <ul class="nav-drawer__list">
+            <li><a class="nav-drawer__link" href="/about/">About</a></li>
+            <li><a class="nav-drawer__link" href="/statement-of-faith/">Statement of Faith</a></li>
+            <li><a class="nav-drawer__link" href="/ministries/" aria-current="page">Ministries</a></li>
+            <li><a class="nav-drawer__link" href="/give/">Give</a></li>
+            <li>
+              <details class="nav-drawer__details">
+                <summary class="nav-drawer__summary">More</summary>
+                <ul class="nav-drawer__sublist">
+                  <li><a class="nav-drawer__sublink" href="/christianity-explored/">Christianity Explored</a></li>
+                  <li><a class="nav-drawer__sublink" href="/translations/">Translations</a></li>
+                  <li><a class="nav-drawer__sublink" href="/missions/">Missions</a></li>
+                  <li><a class="nav-drawer__sublink" href="/privacy-policy/">Privacy Policy</a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-drawer__group">
+          <p class="nav-drawer__label">Sunday service</p>
+          <p class="nav-drawer__info">
+            Every Sunday at 10:00<br />
+            Oirschotsedijk 14B, 5651 GC Eindhoven<br />
+            <a href="https://www.google.com/maps/dir/?api=1&destination=International+Baptist+Church+Eindhoven" target="_blank" rel="noopener">Get directions</a>
+          </p>
+        </div>
+
+        <div class="nav-drawer__group">
+          <ul class="nav-drawer__social">
+            <li><a class="nav-drawer__social-link" href="https://www.facebook.com/IBC.Eindhoven/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a class="nav-drawer__social-link" href="https://www.instagram.com/ibceindhoven/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="nav-drawer__social-link" href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a class="nav-drawer__social-link" href="https://open.spotify.com/playlist/2Ptjc9S7eE4mcIfnjztyhn" target="_blank" rel="noopener">Spotify</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- Page title -->
+      <header class="page-header">
+        <div class="container">
+          <p class="section__label">Ministries</p>
+          <h1 class="page-header__title">Serve and grow together</h1>
+          <p class="page-header__intro">
+            All believers are part of the body of Christ and are called to serve the church with their gifts, talents,
+            callings and vocations. Our ministries are places to grow, belong and serve. If you'd like to join one, get
+            in touch.
+          </p>
+          <blockquote class="quote ministries-quote">
+            <p class="quote__text">“Now there are varieties of gifts, but the same Spirit; and there are varieties of service, but the same Lord; and there are varieties of activities, but it is the same God who empowers them all in everyone. To each is given the manifestation of the Spirit for the common good.”</p>
+            <cite class="quote__cite">1 Corinthians 12:4–7</cite>
+          </blockquote>
+          <nav class="anchor-nav ministries-nav" aria-label="Ministries on this page">
+            <ul class="anchor-nav__list" role="list">
+              <li><a class="anchor-nav__link" href="#men">Men</a></li>
+              <li><a class="anchor-nav__link" href="#women">Women</a></li>
+              <li><a class="anchor-nav__link" href="#fellowship">Fellowship &amp; home groups</a></li>
+              <li><a class="anchor-nav__link" href="#kids">Children</a></li>
+              <li><a class="anchor-nav__link" href="#youth">Cross Life youth</a></li>
+              <li><a class="anchor-nav__link" href="#serving">Serving teams</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Men's ministry -->
+      <section class="section section--surface feature" id="men" aria-labelledby="men-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label">For men</p>
+              <h2 class="section__title" id="men-title">Men's ministry</h2>
+            </div>
+          </div>
+
+          <img
+            class="feature__image"
+            src="https://i0.wp.com/ibc-eindhoven.com/wp-content/uploads/2025/08/mens-with-text.jpg?crop=0,18,100,82&w=1500&ssl=1"
+            alt="Men studying the Bible together"
+            width="1500"
+            height="820"
+            loading="lazy"
+          />
+
+          <div class="feature__body">
+            <div class="prose">
+              <p>Our goal is to become the men God calls us to be: genuine followers of Christ, loving husbands and fathers, priests at home, and kingdom ambassadors, grounded in Scripture and building a faithful community.</p>
+              <p>Our men's ministry is about godly manhood in action: standing firm in the faith, leading our families with grace, loving sacrificially, and glorifying God in all we do. If you want to grow in your faith alongside other men who take God's Word seriously and seek to follow Jesus authentically, this is the place for you.</p>
+              <p>Together, we pursue:</p>
+              <ul>
+                <li>Standing firm in the faith and being a light in a dark world</li>
+                <li>Shepherding our families and leading them with grace and spiritual wisdom</li>
+                <li>Loving our wives as Christ loved the Church, sacrificially and unconditionally</li>
+                <li>Discipling our children in the ways of the Lord</li>
+                <li>Loving God wholeheartedly and living for His glory</li>
+              </ul>
+              <p><strong>Monthly Men's Evening:</strong> dinner, connection and time in God's Word, with biblical discipleship, fellowship and encouragement for one another in our walk with Christ.</p>
+              <p><strong>Weekly Bible Study:</strong> a dedicated time to dive deeper into the Bible, cultivate biblical manhood, ask questions, find encouragement and grow as disciples of Jesus.</p>
+              <p><strong>Daily life:</strong> we walk alongside each other through life's challenges, offering prayer, counsel and help with everyday needs through our WhatsApp group.</p>
+            </div>
+            <aside class="feature__aside">
+              <div class="schedule">
+                <p class="schedule__title">Ways to connect</p>
+                <ul class="schedule__list" role="list">
+                  <li><span class="schedule__name">Monthly Men's Evening</span><span class="schedule__when">First Thursday of the month, 18:45, at the church</span></li>
+                  <li><span class="schedule__name">Weekly Bible Study</span><span class="schedule__when">Thursdays, 19:30 (address on request)</span></li>
+                  <li><span class="schedule__name">WhatsApp group</span><span class="schedule__when">Prayer and practical support, every day</span></li>
+                </ul>
+                <p class="schedule__contact">To connect, email <a href="mailto:men@ibc-eindhoven.com">men@ibc-eindhoven.com</a></p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Women's ministry -->
+      <section class="section feature" id="women" aria-labelledby="women-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label">For women</p>
+              <h2 class="section__title" id="women-title">Women's ministry</h2>
+            </div>
+          </div>
+
+          <img
+            class="feature__image"
+            src="https://i0.wp.com/ibc-eindhoven.com/wp-content/uploads/2025/08/women-with-text-1.jpg?crop=0,18,100,82&w=1500&ssl=1"
+            alt="Women of IBC at a Bible study"
+            width="1500"
+            height="820"
+            loading="lazy"
+          />
+
+          <div class="feature__body">
+            <div class="prose">
+              <p>Our goal is to help women grow in faith, build meaningful friendships, and encourage one another through life's joys and challenges. We believe every woman plays a unique role in God's story, and we want to support one another as we seek to know and follow Jesus Christ.</p>
+              <p>Whether you come on your own or with family, whether you're navigating motherhood or following God's calling in the workplace, whether you want to grow deeper in God's Word or are looking for community and encouragement, there is a place for you.</p>
+              <p>Community is more than just gathering; it's about living out the gospel. We walk with one another through joys and trials, offering prayer, practical support and discipleship. From Bible studies and informal hangouts to helping one another through moves, motherhood and other life changes, we aim to be the hands and feet of Jesus together.</p>
+              <p>We meet for regular Bible studies and host women's events that make space for connection, encouragement and worship in our diverse community. No matter where you're from, how long you'll be here, or where you are in your spiritual journey, you are welcome. Come grow with us.</p>
+            </div>
+            <aside class="feature__aside">
+              <div class="schedule">
+                <p class="schedule__title">Ways to connect</p>
+                <ul class="schedule__list" role="list">
+                  <li><span class="schedule__name">Rooted Moms with Littles</span><span class="schedule__when">Mondays, 10:00, at the church</span></li>
+                  <li><span class="schedule__name">Monday Evening Fellowship</span><span class="schedule__when">Every other Monday, 19:00, at the church</span></li>
+                  <li><span class="schedule__name">Monday Bible Study</span><span class="schedule__when">Every other Monday, 19:30, online</span></li>
+                  <li><span class="schedule__name">Tuesday Bible Study</span><span class="schedule__when">Every other Tuesday, 20:00, online</span></li>
+                  <li><span class="schedule__name">Friday Morning Fellowship</span><span class="schedule__when">Fridays, 10:00, at the church</span></li>
+                </ul>
+                <p class="schedule__contact">To connect, email <a href="mailto:women@ibc-eindhoven.com">women@ibc-eindhoven.com</a></p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fellowship &amp; home groups -->
+      <section class="section section--surface feature" id="fellowship" aria-labelledby="fellowship-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label">For everyone</p>
+              <h2 class="section__title" id="fellowship-title">Fellowship &amp; home groups</h2>
+            </div>
+          </div>
+
+          <img
+            class="feature__image"
+            src="https://i0.wp.com/ibc-eindhoven.com/wp-content/uploads/2025/08/fellowship-with-text-1.jpg?crop=0,18,100,82&w=1500&ssl=1"
+            alt="A home group meeting"
+            width="1500"
+            height="820"
+            loading="lazy"
+          />
+
+          <div class="feature__body">
+            <div class="prose">
+              <p>The goal of our fellowship ministry is to offer many opportunities to come together and strengthen our relationship with the Lord and with one another. We have groups for people of all ages and stages of life.</p>
+              <p>We were designed by our Creator to live in community. Let's rub shoulders to grow more like Jesus, live out the fruit of the Spirit, carry each other's burdens and hold one another up in prayer. Whether you're new or have been here for years, there's a place for you to connect, grow and serve.</p>
+              <p><strong>Home groups</strong> meet across Eindhoven and its suburbs for Bible study, prayer and fellowship in a relaxed, homely setting. Find the time and place that fits you.</p>
+              <p><strong>Young adults</strong> dive into the Bible through study, discussion, worship and community every Wednesday at various locations.</p>
+              <p><strong>The prayer group</strong> meets every two weeks online for focused intercession, and every quarter in person for an extended time of worship and prayer. Whatever your experience with prayer, you're welcome. For the link or to share a prayer request, email <a href="mailto:prayer@ibc-eindhoven.com">prayer@ibc-eindhoven.com</a>.</p>
+            </div>
+            <aside class="feature__aside">
+              <div class="schedule">
+                <p class="schedule__title">Ways to connect</p>
+                <ul class="schedule__list" role="list">
+                  <li><span class="schedule__name">Home groups</span><span class="schedule__when">Mondays 20:00, Fridays 18:00 and 20:00</span></li>
+                  <li><span class="schedule__name">Young Adults</span><span class="schedule__when">Wednesdays, 18:30</span></li>
+                  <li><span class="schedule__name">Prayer Meeting</span><span class="schedule__when">Wednesdays, 20:00, online</span></li>
+                </ul>
+                <p class="schedule__contact">To connect, email <a href="mailto:fellowship@ibc-eindhoven.com">fellowship@ibc-eindhoven.com</a></p>
+              </div>
+              <blockquote class="quote">
+                <p class="quote__text">“And let us consider how we may spur one another on toward love and good deeds, not giving up meeting together, as some are in the habit of doing, but encouraging one another—and all the more as you see the Day approaching.”</p>
+                <cite class="quote__cite">Hebrews 10:24–25</cite>
+              </blockquote>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Children's ministry -->
+      <section class="section feature" id="kids" aria-labelledby="kids-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label">Ages 0–12</p>
+              <h2 class="section__title" id="kids-title">Children's ministry</h2>
+            </div>
+          </div>
+
+          <img
+            class="feature__image"
+            src="https://i0.wp.com/ibc-eindhoven.com/wp-content/uploads/2025/08/children-with-text.jpg?crop=0,18,100,82&w=1500&ssl=1"
+            alt="Children raising their hands outdoors"
+            width="1500"
+            height="820"
+            loading="lazy"
+          />
+
+          <div class="feature__body">
+            <div class="prose">
+              <p>During the Sunday service at 10:00 we offer children's programmes for ages 0–12, where kids learn about Jesus in interactive, fun and age-appropriate ways. After the morning announcements, children are invited to join their groups. Parents are also welcome to keep their children with them in the main service.</p>
+              <p><strong>Creche (0–3).</strong> Little ones are cared for in a room near the main service. We lovingly and respectfully look after them and teach them about God through stories, songs and play. A healthy snack is provided, and parents are welcome to stay with their children.</p>
+              <p><strong>Juniors (4–8).</strong> We teach a Bible story in a way that suits their age and language level, and make crafts related to the story. Because not all young children speak English, there are two classes: one in English and one in Dutch.</p>
+              <p><strong>Seniors (9–12).</strong> Lessons in English, covering the same Bible stories as the Juniors, with more depth and adapted to their age.</p>
+              <p><strong>Curriculum.</strong> We use the Answers Bible Curriculum by Answers in Genesis, a Bible-based, Christ-centred programme that teaches a clear understanding of the Bible, starting with Genesis.</p>
+              <p><strong>Our vision.</strong> By the time a child graduates from Children's Church, we pray that they:</p>
+              <ul>
+                <li>understand and can explain the Gospel of Jesus Christ, recognising their need for His saving grace</li>
+                <li>understand the overarching story of the Bible, from creation to redemption to restoration</li>
+                <li>can find, read and apply God's Word in their daily lives</li>
+                <li>have seen living examples of mature Christian faith in their teachers</li>
+                <li>have learned to build a personal relationship with Jesus through prayer</li>
+                <li>have experienced Children's Church as a safe and welcoming place</li>
+                <li>understand their identity and purpose in the body of Christ: to worship God, build each other up and joyfully share the Good News</li>
+              </ul>
+            </div>
+            <aside class="feature__aside">
+              <div class="schedule">
+                <p class="schedule__title">During the service</p>
+                <ul class="schedule__list" role="list">
+                  <li><span class="schedule__name">Creche, ages 0–3</span><span class="schedule__when">Sundays, 10:00</span></li>
+                  <li><span class="schedule__name">Juniors, ages 4–8</span><span class="schedule__when">Sundays, 10:00, in English or Dutch</span></li>
+                  <li><span class="schedule__name">Seniors, ages 9–12</span><span class="schedule__when">Sundays, 10:00, in English</span></li>
+                </ul>
+                <p class="schedule__contact">To connect, email <a href="mailto:childrenchurch@ibc-eindhoven.com">childrenchurch@ibc-eindhoven.com</a></p>
+              </div>
+              <blockquote class="quote">
+                <p class="quote__text">“Let the little children come to Me, and do not hinder them, for the kingdom of heaven belongs to such as these.”</p>
+                <cite class="quote__cite">Matthew 19:14</cite>
+              </blockquote>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cross Life youth -->
+      <section class="section section--surface feature" id="youth" aria-labelledby="youth-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label">Ages 12–16</p>
+              <h2 class="section__title" id="youth-title">Cross Life youth</h2>
+            </div>
+          </div>
+
+          <img
+            class="feature__image"
+            src="https://i0.wp.com/ibc-eindhoven.com/wp-content/uploads/2025/08/cross-life-with-text.jpg?crop=0,18,100,82&w=1500&ssl=1"
+            alt="Teenagers at a Cross Life evening"
+            width="1500"
+            height="820"
+            loading="lazy"
+          />
+
+          <div class="feature__body">
+            <div class="prose">
+              <p>Almost every part of life changes as we grow up: new schools and friendships, changing relationships, expectations and roles. That calls for a solid foundation of Bible knowledge and strong Christian friendships. Welcome to Cross Life!</p>
+              <p>If you're between 12 and 16 and looking for a place where you can be yourself, ask real questions about life and faith, and meet people who truly care, you're invited. As we read through the Bible together, we explore what it means to follow Jesus today: how to deal with struggles, find purpose and live with hope.</p>
+              <p>But Cross Life isn't only Bible study. We care about friendship, because feeling welcome and rooted in your church family matters just as much. So every meeting starts with dinner together and ends with games and fellowship.</p>
+              <p>Whether you've been in church all your life or are just curious, you're welcome. No pressure, no judgement, just real conversations and honest questions. Come as you are. We'll save you a seat!</p>
+            </div>
+            <aside class="feature__aside">
+              <div class="schedule">
+                <p class="schedule__title">When we meet</p>
+                <ul class="schedule__list" role="list">
+                  <li><span class="schedule__name">Cross Life</span><span class="schedule__when">Every two weeks, Sunday evenings, at the church</span></li>
+                  <li><span class="schedule__name">Each evening</span><span class="schedule__when">Dinner, Bible, games and fellowship</span></li>
+                </ul>
+                <p class="schedule__contact">To connect, email <a href="mailto:crosslife@ibc-eindhoven.com">crosslife@ibc-eindhoven.com</a></p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Serving teams -->
+      <section class="section" id="serving" aria-labelledby="serving-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label">Use your gifts</p>
+              <h2 class="section__title" id="serving-title">Serving teams</h2>
+            </div>
+          </div>
+          <div class="section__intro">
+            <p>
+              There are many ways to worship and serve God. Do you have a heart for missions or prayer? Do you sing or
+              play an instrument? Would you enjoy working with audio, video or slides, social media, the creche or the
+              kitchen? Or helping the facility or welcome team? We're always looking for joyful volunteers, so let's
+              come together to serve and build His Kingdom.
+            </p>
+          </div>
+
+          <ul class="card-grid" role="list">
+            <li class="card ministries-team">
+              <h3 class="card__title">Facility</h3>
+              <p class="card__text">Makes sure every gathering is set up and organised: services, fellowship, communion and all the details that help things run smoothly.</p>
+              <a class="link-arrow card__link" href="mailto:facility@ibc-eindhoven.com">facility@ibc-eindhoven.com</a>
+            </li>
+            <li class="card ministries-team">
+              <h3 class="card__title">Media</h3>
+              <p class="card__text">From social media posts to website updates and a bi-monthly newsletter, connecting people creatively and prayerfully.</p>
+              <a class="link-arrow card__link" href="mailto:media@ibc-eindhoven.com">media@ibc-eindhoven.com</a>
+            </li>
+            <li class="card ministries-team">
+              <h3 class="card__title">Missions</h3>
+              <p class="card__text">Helps us live out Jesus' call to go into all the world, partnering in prayer and giving to bring gospel hope to our neighbours and the nations.</p>
+              <a class="link-arrow card__link" href="mailto:missions@ibc-eindhoven.com">missions@ibc-eindhoven.com</a>
+            </li>
+            <li class="card ministries-team">
+              <h3 class="card__title">Music</h3>
+              <p class="card__text">Leads heartfelt worship that draws hearts to God, through contemporary songs and timeless hymns.</p>
+              <a class="link-arrow card__link" href="mailto:music@ibc-eindhoven.com">music@ibc-eindhoven.com</a>
+            </li>
+            <li class="card ministries-team">
+              <h3 class="card__title">Prayer</h3>
+              <p class="card__text">Prays for our church, community and world, every two weeks on Zoom and every quarter in person. Everyone is welcome.</p>
+              <a class="link-arrow card__link" href="mailto:prayer@ibc-eindhoven.com">prayer@ibc-eindhoven.com</a>
+            </li>
+            <li class="card ministries-team">
+              <h3 class="card__title">Welcoming</h3>
+              <p class="card__text">Helps everyone who walks through our doors feel seen, valued and at home, with the same welcome Jesus gives us.</p>
+              <a class="link-arrow card__link" href="mailto:welcome@ibc-eindhoven.com">welcome@ibc-eindhoven.com</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Footer with newsletter -->
+    <footer class="site-footer">
+      <div class="site-footer__newsletter">
+        <div class="container site-footer__newsletter-inner">
+          <div>
+            <h2 class="site-footer__newsletter-title">Get the weekly church email</h2>
+            <p class="site-footer__newsletter-text">News, events and prayer requests, once a week.</p>
+          </div>
+          <!-- TODO: connect to the newsletter provider (open question 4). -->
+          <form class="site-footer__form" action="#" method="post">
+            <div class="form-field">
+              <label class="form-field__label" for="newsletter-email">Email address</label>
+              <input class="form-field__input" id="newsletter-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <button class="button button--accent" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="site-footer__main">
+        <div class="container">
+          <div class="site-footer__columns">
+            <div>
+              <img class="site-footer__logo" src="../images/logo-black.png" alt="IBC Eindhoven" width="555" height="199" loading="lazy" />
+              <p>Worshipping God – Building Believers – Sharing Jesus</p>
+            </div>
+
+            <nav aria-label="Footer">
+              <h2 class="site-footer__heading">Explore</h2>
+              <ul class="site-footer__list">
+                <li><a class="site-footer__link" href="/about/">About</a></li>
+                <li><a class="site-footer__link" href="/statement-of-faith/">Statement of Faith</a></li>
+                <li><a class="site-footer__link" href="/ministries/">Ministries</a></li>
+                <li><a class="site-footer__link" href="/give/">Give</a></li>
+                <li><a class="site-footer__link" href="/christianity-explored/">Christianity Explored</a></li>
+                <li><a class="site-footer__link" href="/translations/">Translations</a></li>
+                <li><a class="site-footer__link" href="/missions/">Missions</a></li>
+                <li><a class="site-footer__link" href="/privacy-policy/">Privacy Policy</a></li>
+              </ul>
+            </nav>
+
+            <div>
+              <h2 class="site-footer__heading">Contact</h2>
+              <address class="site-footer__address">
+                Oirschotsedijk 14B<br />
+                5651 GC Eindhoven<br />
+                <a class="site-footer__link" href="mailto:info@ibc-eindhoven.com">info@ibc-eindhoven.com</a>
+              </address>
+            </div>
+
+            <div>
+              <h2 class="site-footer__heading">Follow</h2>
+              <ul class="site-footer__list">
+                <li><a class="site-footer__link" href="https://www.facebook.com/IBC.Eindhoven/" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a class="site-footer__link" href="https://www.instagram.com/ibceindhoven/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a class="site-footer__link" href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw" target="_blank" rel="noopener">YouTube</a></li>
+                <li><a class="site-footer__link" href="https://open.spotify.com/playlist/2Ptjc9S7eE4mcIfnjztyhn" target="_blank" rel="noopener">Spotify</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="site-footer__bottom">
+            © <span data-current-year>2026</span> International Baptist Church Eindhoven · ANBI registered
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
