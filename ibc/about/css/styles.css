@@ -1,0 +1,5 @@
+/* About page sections. Mobile first. */
+
+.about-statements {
+  padding-bottom: var(--section-space);
+}

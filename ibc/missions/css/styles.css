@@ -1,0 +1,64 @@
+/* Missions page. Mobile first. */
+
+.missions-nav {
+  margin-top: var(--space-4);
+}
+
+/* Missionary profile: portrait + bio. The source photos are only ~300px wide,
+   so the portrait is capped near that size to stay sharp. */
+.missionary {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.missionary__photo {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.missionary__content {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.cta__text a {
+  color: var(--color-accent-text);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .missionary {
+    grid-template-columns: 260px minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-5);
+  }
+
+  /* Photo on the right for every other profile. */
+  .missionary--reverse {
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+
+  .missionary--reverse .missionary__photo {
+    order: 2;
+  }
+}
+
+@media (min-width: 980px) {
+  .missionary,
+  .missionary--reverse {
+    gap: var(--space-6);
+  }
+
+  .missionary {
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+
+  .missionary--reverse {
+    grid-template-columns: minmax(0, 1fr) 300px;
+  }
+}

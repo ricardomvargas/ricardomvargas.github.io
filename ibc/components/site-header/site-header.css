@@ -1,0 +1,189 @@
+/* Site header (guidelines 6.1). Mobile first: logo and hamburger; centered nav from lg. */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  height: var(--header-height);
+  background: var(--color-bg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.site-header__bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  height: 100%;
+  padding-inline: var(--container-pad);
+}
+
+/* Icon with the name underneath. */
+.site-header__logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 44px;
+  color: var(--color-heading);
+  text-decoration: none;
+}
+
+.site-header__logo-image {
+  width: auto;
+  height: 30px;
+}
+
+.site-header__logo-text {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+
+.site-header__nav {
+  display: none;
+}
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.site-header__menu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-heading);
+  cursor: pointer;
+}
+
+.site-header__menu-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.site-header__backdrop {
+  position: fixed;
+  inset: var(--header-height) 0 0;
+  z-index: -1;
+  background: var(--color-overlay);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration) var(--ease-out), visibility var(--duration);
+}
+
+.site-header__backdrop--visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (min-width: 980px) {
+  .site-header__logo-image {
+    height: 36px;
+  }
+
+  /* lg: nav is centered in the space between logo and menu button, so it
+     never overlaps them. */
+  .site-header__nav {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-self: stretch;
+  }
+
+  .site-header__list {
+    display: flex;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    pointer-events: auto;
+  }
+
+  .site-header__item {
+    height: 100%;
+  }
+
+  .site-header__link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    height: 100%;
+    padding: 0 15px;
+    border: 0;
+    background: none;
+    color: var(--color-text);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .site-header__link::after {
+    content: "";
+    position: absolute;
+    right: 15px;
+    bottom: 0;
+    left: 15px;
+    height: 2px;
+    background: var(--color-accent);
+    transform: scaleX(0);
+    transition: transform var(--duration) var(--ease-out);
+  }
+
+  .site-header__link--active::after,
+  .site-header__link[aria-expanded="true"]::after {
+    transform: scaleX(1);
+  }
+
+  .site-header__chevron {
+    width: 6px;
+    height: 6px;
+    margin-top: -3px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform var(--duration) var(--ease-out);
+  }
+
+  .site-header__link[aria-expanded="true"] .site-header__chevron {
+    margin-top: 3px;
+    transform: rotate(-135deg);
+  }
+}
+
+@media (min-width: 980px) and (hover: hover) {
+  .site-header__link:hover {
+    color: var(--color-heading);
+  }
+
+  .site-header__link:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+/* xl: the nav is centered across the full bar width, like DG. */
+@media (min-width: 1270px) {
+  .site-header__nav {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .site-header__list {
+    pointer-events: auto;
+  }
+}

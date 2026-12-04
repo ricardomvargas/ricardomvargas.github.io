@@ -1,0 +1,27 @@
+/* Home page sections. Mobile first. */
+
+/* Welcome */
+.home-welcome {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.home-welcome__intro {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.home-welcome__title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-stretch: 125%;
+  font-weight: 800;
+  line-height: 1.05;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+
+.home-welcome__text {
+  font-size: var(--text-lg);
+  line-height: 1.6;
+}

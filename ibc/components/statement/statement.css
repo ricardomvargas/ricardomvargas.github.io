@@ -1,0 +1,33 @@
+/* Short statements with an accent rule on top (mission, vision). */
+.statement-list {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.statement {
+  padding-top: var(--space-2);
+  border-top: 2px solid var(--color-accent);
+}
+
+.statement__title {
+  margin-bottom: var(--space-1);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.statement__text {
+  color: var(--color-heading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .statement-list {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-5);
+  }
+}

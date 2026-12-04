@@ -1,0 +1,14 @@
+/* Ministries page. Mobile first. */
+
+.ministries-quote {
+  margin-top: var(--space-4);
+}
+
+.ministries-nav {
+  margin-top: var(--space-4);
+}
+
+.ministries-team {
+  padding-top: var(--space-2);
+  border-top: 2px solid var(--color-accent);
+}

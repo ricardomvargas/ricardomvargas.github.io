@@ -1,0 +1,72 @@
+/* Buttons and arrow links (guidelines 6.8). */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-dark);
+  border-radius: 0;
+  background: var(--color-dark);
+  color: var(--color-on-dark);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--duration) var(--ease-out), color var(--duration) var(--ease-out);
+}
+
+.button--secondary {
+  background: transparent;
+  color: var(--color-dark);
+}
+
+/* Accent call to action (e.g. newsletter subscribe). */
+.button--accent {
+  border-color: var(--color-action);
+  background: var(--color-action);
+  color: var(--color-on-dark);
+}
+
+@media (hover: hover) {
+  .button:hover {
+    background: var(--ibc-black);
+    border-color: var(--ibc-black);
+  }
+
+  .button--secondary:hover {
+    background: var(--color-dark);
+    color: var(--color-on-dark);
+  }
+
+  .button--accent:hover {
+    border-color: var(--color-action-hover);
+    background: var(--color-action-hover);
+  }
+}
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 44px;
+  color: var(--color-text);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-arrow::after {
+  content: "→";
+  transition: transform var(--duration) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .link-arrow:hover {
+    color: var(--color-accent-text);
+  }
+
+  .link-arrow:hover::after {
+    transform: translateX(4px);
+  }
+}

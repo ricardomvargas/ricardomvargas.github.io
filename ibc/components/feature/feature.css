@@ -1,0 +1,41 @@
+/* Feature section: title, a large image across the full content width,
+   then text with a side quote. Mobile first. */
+.feature__image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-bottom: var(--space-4);
+}
+
+.feature__body {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.feature__aside {
+  align-self: start;
+}
+
+.feature__aside .quote {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .feature__image {
+    aspect-ratio: 16 / 9;
+    margin-bottom: var(--space-5);
+  }
+}
+
+@media (min-width: 980px) {
+  .feature__body {
+    grid-template-columns: 3fr 2fr;
+    gap: var(--space-5);
+  }
+
+  /* Quote stays in view while the text scrolls. */
+  .feature__aside {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-3));
+  }
+}

@@ -1,0 +1,17 @@
+/* Running text: paragraph spacing and list styles. */
+.prose {
+  line-height: 1.7;
+}
+
+.prose > * + * {
+  margin-top: var(--space-2);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.25em;
+}
+
+.prose li + li {
+  margin-top: var(--space-1);
+}
