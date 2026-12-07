@@ -25,3 +25,95 @@
   font-size: var(--text-lg);
   line-height: 1.6;
 }
+
+/* Watch live: dark band with a call to watch the Sunday service on YouTube.
+   Stacked on phones; text and actions side by side from md. */
+.home-live {
+  background: var(--color-dark);
+  color: var(--color-on-dark);
+}
+
+.home-live__inner {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.home-live__content {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.home-live__label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-accent-on-dark);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.home-live__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: home-live-pulse 2s ease-in-out infinite;
+}
+
+.home-live__title {
+  color: var(--color-on-dark);
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+.home-live__text {
+  font-size: var(--text-lg);
+  line-height: 1.6;
+}
+
+.home-live__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.home-live__link {
+  color: var(--color-on-dark);
+}
+
+.home-live :focus-visible {
+  outline-color: var(--color-accent-on-dark);
+}
+
+@media (hover: hover) {
+  .home-live__link:hover {
+    color: var(--color-accent-on-dark);
+  }
+}
+
+@keyframes home-live-pulse {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-live__dot {
+    animation: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .home-live__inner {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: var(--space-5);
+  }
+
+  .home-live__actions {
+    justify-content: flex-end;
+  }
+}

@@ -70,3 +70,26 @@
     transform: translateX(4px);
   }
 }
+
+/* Call to action on dark surfaces: lime with charcoal text (6.2:1). */
+.button--on-dark {
+  border-color: var(--color-accent-on-dark);
+  background: var(--color-accent-on-dark);
+  color: var(--color-dark);
+}
+
+@media (hover: hover) {
+  .button--on-dark:hover {
+    border-color: var(--color-on-dark);
+    background: var(--color-on-dark);
+    color: var(--color-dark);
+  }
+}
+
+/* Small icon before the label, e.g. a play triangle. */
+.button__icon {
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: var(--space-1);
+  flex-shrink: 0;
+}

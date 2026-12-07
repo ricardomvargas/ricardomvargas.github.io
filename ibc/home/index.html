@@ -57,6 +57,7 @@
             <li class="site-header__item"><a class="site-header__link" href="/about/">About</a></li>
             <li class="site-header__item"><a class="site-header__link" href="/statement-of-faith/">Statement of Faith</a></li>
             <li class="site-header__item"><a class="site-header__link" href="/ministries/">Ministries</a></li>
+            <li class="site-header__item"><a class="site-header__link" href="/videos/">Watch</a></li>
             <li class="site-header__item"><a class="site-header__link" href="/give/">Give</a></li>
             <li class="site-header__item">
               <button
@@ -152,6 +153,7 @@
             <li><a class="nav-drawer__link" href="/about/">About</a></li>
             <li><a class="nav-drawer__link" href="/statement-of-faith/">Statement of Faith</a></li>
             <li><a class="nav-drawer__link" href="/ministries/">Ministries</a></li>
+            <li><a class="nav-drawer__link" href="/videos/">Watch</a></li>
             <li><a class="nav-drawer__link" href="/give/">Give</a></li>
             <li>
               <details class="nav-drawer__details">
@@ -229,60 +231,47 @@
         </div>
       </section>
 
-      <!-- 3. Visit block + map -->
-      <section class="section section--surface" aria-labelledby="visit-title">
-        <div class="container">
-          <div class="section__header">
-            <div class="section__heading">
-              <p class="section__label">Sunday service</p>
-              <h2 class="section__title" id="visit-title">Join us on Sunday</h2>
-            </div>
-          </div>
-
-          <div class="visit">
-            <dl class="visit__details">
-              <div>
-                <dt class="visit__term">When</dt>
-                <dd class="visit__value visit__value--large">Every Sunday at 10:00</dd>
-              </div>
-              <div>
-                <dt class="visit__term">Where</dt>
-                <dd class="visit__value">
-                  Oirschotsedijk 14B, 5651 GC Eindhoven<br />
-                  <a class="link-arrow" href="https://www.google.com/maps/dir/?api=1&destination=International+Baptist+Church+Eindhoven" target="_blank" rel="noopener">Get directions</a>
-                </dd>
-              </div>
-              <div>
-                <dt class="visit__term">Language</dt>
-                <dd class="visit__value">
-                  The service is in English, with live translation into Dutch, Portuguese, Spanish, Ukrainian and
-                  Persian. <a href="/translations/">How translation works</a>
-                </dd>
-              </div>
-              <div>
-                <dt class="visit__term">Kids</dt>
-                <dd class="visit__value">Creche and Children's Church for ages 0–12 during the service.</dd>
-              </div>
-              <div>
-                <dt class="visit__term">Contact</dt>
-                <dd class="visit__value"><a href="mailto:info@ibc-eindhoven.com">info@ibc-eindhoven.com</a></dd>
-              </div>
-            </dl>
-
-            <iframe
-              class="visit__map"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2485.363248739847!2d5.477144977144202!3d51.46984637180484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c6d97dc1cefc2f%3A0x5c71e9e2153e6256!2sInternational%20Baptist%20Church%20Eindhoven!5e0!3m2!1sen!2snl!4v1737663869500!5m2!1sen!2snl"
-              title="Map showing the location of IBC Eindhoven"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
+      <!-- 3. Pastor -->
+      <section class="section section--surface" aria-labelledby="pastor-title">
+        <div class="container media-text">
+          <img
+            class="media-text__image"
+            src="https://i0.wp.com/ibc-eindhoven.com/wp-content/uploads/2025/04/pastor-auke-home.jpg?w=1000&ssl=1"
+            alt="Pastor Auke Rienstra preaching at IBC Eindhoven"
+            width="1000"
+            height="667"
+            loading="lazy"
+          />
+          <div class="media-text__content">
+            <p class="section__label">Our pastor</p>
+            <h2 class="section__title" id="pastor-title">Auke Rienstra</h2>
+            <p>
+              Born in the Netherlands, Auke moved to Australia after meeting his wife, Grace, and completed his
+              Masters in Ministry there. He is a father of four and passionate about teaching the Gospel.
+            </p>
+            <blockquote class="quote">
+              <p class="quote__text">“A nobody telling everybody about Somebody who can save anybody. It's all about Jesus!”</p>
+            </blockquote>
+            <a class="link-arrow" href="/about/">Meet our pastor and leaders</a>
           </div>
         </div>
       </section>
 
-      <!-- 4. Ministries -->
-      <section class="section" aria-labelledby="ministries-title">
+      <!-- 4. Statement of Faith teaser -->
+      <section class="section" aria-labelledby="faith-title">
+        <div class="container cta">
+          <p class="section__label">What we believe</p>
+          <h2 class="section__title" id="faith-title">Statement of Faith</h2>
+          <p class="cta__text">
+            We believe the Bible is the inspired Word of God and the authoritative basis for what we believe and how
+            we live. Our Statement of Faith sets out the essential doctrines of grace found in Scripture.
+          </p>
+          <a class="button button--secondary" href="/statement-of-faith/">Read the full statement</a>
+        </div>
+      </section>
+
+      <!-- 5. Ministries -->
+      <section class="section section--surface" aria-labelledby="ministries-title">
         <div class="container">
           <div class="section__header">
             <div class="section__heading">
@@ -325,8 +314,8 @@
         </div>
       </section>
 
-      <!-- 5. Kids & youth -->
-      <section class="section section--surface" aria-labelledby="kids-title">
+      <!-- 6. Kids & youth -->
+      <section class="section" aria-labelledby="kids-title">
         <div class="container">
           <div class="section__header">
             <div class="section__heading">
@@ -367,32 +356,6 @@
               </div>
             </li>
           </ul>
-        </div>
-      </section>
-
-      <!-- 6. Pastor -->
-      <section class="section" aria-labelledby="pastor-title">
-        <div class="container media-text">
-          <img
-            class="media-text__image"
-            src="https://i0.wp.com/ibc-eindhoven.com/wp-content/uploads/2025/04/pastor-auke-home.jpg?w=1000&ssl=1"
-            alt="Pastor Auke Rienstra preaching at IBC Eindhoven"
-            width="1000"
-            height="667"
-            loading="lazy"
-          />
-          <div class="media-text__content">
-            <p class="section__label">Our pastor</p>
-            <h2 class="section__title" id="pastor-title">Auke Rienstra</h2>
-            <p>
-              Born in the Netherlands, Auke moved to Australia after meeting his wife, Grace, and completed his
-              Masters in Ministry there. He is a father of four and passionate about teaching the Gospel.
-            </p>
-            <blockquote class="quote">
-              <p class="quote__text">“A nobody telling everybody about Somebody who can save anybody. It's all about Jesus!”</p>
-            </blockquote>
-            <a class="link-arrow" href="/about/">Meet our pastor and leaders</a>
-          </div>
         </div>
       </section>
 
@@ -450,21 +413,97 @@
         </div>
       </section>
 
-      <!-- 8. Statement of Faith teaser -->
-      <section class="section" aria-labelledby="faith-title">
-        <div class="container cta">
-          <p class="section__label">What we believe</p>
-          <h2 class="section__title" id="faith-title">Statement of Faith</h2>
-          <p class="cta__text">
-            We believe the Bible is the inspired Word of God and the authoritative basis for what we believe and how
-            we live. Our Statement of Faith sets out the essential doctrines of grace found in Scripture.
-          </p>
-          <a class="button button--secondary" href="/statement-of-faith/">Read the full statement</a>
+      <!-- 8. Visit block + map -->
+      <section class="section" aria-labelledby="visit-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label">Sunday service</p>
+              <h2 class="section__title" id="visit-title">Join us on Sunday</h2>
+            </div>
+          </div>
+
+          <div class="visit">
+            <dl class="visit__details">
+              <div>
+                <dt class="visit__term">When</dt>
+                <dd class="visit__value visit__value--large">Every Sunday at 10:00</dd>
+              </div>
+              <div>
+                <dt class="visit__term">Where</dt>
+                <dd class="visit__value">
+                  Oirschotsedijk 14B, 5651 GC Eindhoven<br />
+                  <a class="link-arrow" href="https://www.google.com/maps/dir/?api=1&destination=International+Baptist+Church+Eindhoven" target="_blank" rel="noopener">Get directions</a>
+                </dd>
+              </div>
+              <div>
+                <dt class="visit__term">Language</dt>
+                <dd class="visit__value">
+                  The service is in English, with live translation into Dutch, Portuguese, Spanish, Ukrainian and
+                  Persian. <a href="/translations/">How translation works</a>
+                </dd>
+              </div>
+              <div>
+                <dt class="visit__term">Kids</dt>
+                <dd class="visit__value">Creche and Children's Church for ages 0–12 during the service.</dd>
+              </div>
+              <div>
+                <dt class="visit__term">Contact</dt>
+                <dd class="visit__value"><a href="mailto:info@ibc-eindhoven.com">info@ibc-eindhoven.com</a></dd>
+              </div>
+            </dl>
+
+            <iframe
+              class="visit__map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2485.363248739847!2d5.477144977144202!3d51.46984637180484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c6d97dc1cefc2f%3A0x5c71e9e2153e6256!2sInternational%20Baptist%20Church%20Eindhoven!5e0!3m2!1sen!2snl!4v1737663869500!5m2!1sen!2snl"
+              title="Map showing the location of IBC Eindhoven"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Watch live on YouTube -->
+      <section class="section home-live" aria-labelledby="live-title">
+        <div class="container home-live__inner">
+          <div class="home-live__content">
+            <p class="home-live__label">
+              <span class="home-live__dot" aria-hidden="true"></span>
+              Live every Sunday at 10:00
+            </p>
+            <h2 class="home-live__title" id="live-title">Can't be there in person? Watch online</h2>
+            <p class="home-live__text">
+              Our Sunday service is streamed live on YouTube, so you can worship with us from home, while
+              travelling or when you're unwell.
+            </p>
+          </div>
+
+          <div class="home-live__actions">
+            <a
+              class="button button--on-dark"
+              href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw/live"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+              Watch live on YouTube<span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+            <a
+              class="link-arrow home-live__link"
+              href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw"
+              target="_blank"
+              rel="noopener"
+            >Visit our channel<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
         </div>
       </section>
     </main>
 
-    <!-- 9. Footer with newsletter -->
+    <!-- 10. Footer with newsletter -->
     <footer class="site-footer">
       <div class="site-footer__newsletter">
         <div class="container site-footer__newsletter-inner">
@@ -497,6 +536,7 @@
                 <li><a class="site-footer__link" href="/about/">About</a></li>
                 <li><a class="site-footer__link" href="/statement-of-faith/">Statement of Faith</a></li>
                 <li><a class="site-footer__link" href="/ministries/">Ministries</a></li>
+                <li><a class="site-footer__link" href="/videos/">Watch</a></li>
                 <li><a class="site-footer__link" href="/give/">Give</a></li>
                 <li><a class="site-footer__link" href="/christianity-explored/">Christianity Explored</a></li>
                 <li><a class="site-footer__link" href="/translations/">Translations</a></li>

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Videos — International Baptist Church Eindhoven</title>
+    <meta
+      name="description"
+      content="Watch Sunday services and sermons from International Baptist Church Eindhoven. We stream live on YouTube every Sunday at 10:00."
+    />
+
+    <link rel="preload" href="../fonts/montserrat-variable-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/archivo-expanded-800-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles/fonts.css" />
+    <link rel="stylesheet" href="../styles/tokens.css" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../components/section/section.css" />
+    <link rel="stylesheet" href="../components/button/button.css" />
+    <link rel="stylesheet" href="../components/site-header/site-header.css" />
+    <link rel="stylesheet" href="../components/nav-dropdown/nav-dropdown.css" />
+    <link rel="stylesheet" href="../components/nav-drawer/nav-drawer.css" />
+    <link rel="stylesheet" href="../components/page-header/page-header.css" />
+    <link rel="stylesheet" href="../components/pagination/pagination.css" />
+    <link rel="stylesheet" href="../components/form-field/form-field.css" />
+    <link rel="stylesheet" href="../components/site-footer/site-footer.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script type="module" src="../components/site-header/site-header.js"></script>
+    <script type="module" src="../components/nav-drawer/nav-drawer.js"></script>
+    <script type="module" src="../components/site-footer/site-footer.js"></script>
+    <script type="module" src="js/video-list.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Site header -->
+    <header class="site-header">
+      <div class="site-header__bar">
+        <a class="site-header__logo" href="/home/" aria-label="IBC Eindhoven home">
+          <img
+            class="site-header__logo-image"
+            src="../images/logo-black.png"
+            alt=""
+            width="555"
+            height="199"
+          />
+          <span class="site-header__logo-text" aria-hidden="true">IBC Eindhoven</span>
+        </a>
+
+        <nav class="site-header__nav" aria-label="Main">
+          <ul class="site-header__list">
+            <li class="site-header__item"><a class="site-header__link" href="/about/">About</a></li>
+            <li class="site-header__item"><a class="site-header__link" href="/statement-of-faith/">Statement of Faith</a></li>
+            <li class="site-header__item"><a class="site-header__link" href="/ministries/">Ministries</a></li>
+            <li class="site-header__item"><a class="site-header__link site-header__link--active" href="/videos/" aria-current="page">Watch</a></li>
+            <li class="site-header__item"><a class="site-header__link" href="/give/">Give</a></li>
+            <li class="site-header__item">
+              <button
+                class="site-header__link"
+                type="button"
+                aria-expanded="false"
+                aria-controls="dropdown-more"
+                data-dropdown-trigger
+              >
+                More <span class="site-header__chevron" aria-hidden="true"></span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-header__actions">
+          <button
+            class="site-header__menu-button"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-drawer"
+            data-drawer-open
+          >
+            <svg class="site-header__menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.6" fill="none" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dropdown: More -->
+      <div class="nav-dropdown" id="dropdown-more">
+        <div class="container">
+          <ul class="nav-dropdown__list">
+            <li>
+              <a class="nav-dropdown__link" href="/christianity-explored/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">CE</span>
+                <span>
+                  <span class="nav-dropdown__title">Christianity Explored</span>
+                  <span class="nav-dropdown__description">A course for anyone exploring the faith</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-dropdown__link" href="/translations/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">Tr</span>
+                <span>
+                  <span class="nav-dropdown__title">Translations</span>
+                  <span class="nav-dropdown__description">Live service translation in 5 languages</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-dropdown__link" href="/missions/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">Mi</span>
+                <span>
+                  <span class="nav-dropdown__title">Missions</span>
+                  <span class="nav-dropdown__description">The missionaries we support</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-dropdown__link" href="/privacy-policy/">
+                <span class="nav-dropdown__thumb nav-dropdown__thumb--placeholder" aria-hidden="true">Pr</span>
+                <span>
+                  <span class="nav-dropdown__title">Privacy Policy</span>
+                  <span class="nav-dropdown__description">How we handle your personal data</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-header__backdrop"></div>
+    </header>
+
+    <!-- Side drawer -->
+    <div class="nav-drawer" id="nav-drawer">
+      <div class="nav-drawer__backdrop"></div>
+      <div class="nav-drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="nav-drawer__top">
+          <button class="nav-drawer__close" type="button" aria-label="Close menu">
+            <svg class="nav-drawer__close-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6" fill="none" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="nav-drawer__group" aria-label="Main">
+          <ul class="nav-drawer__list">
+            <li><a class="nav-drawer__link" href="/about/">About</a></li>
+            <li><a class="nav-drawer__link" href="/statement-of-faith/">Statement of Faith</a></li>
+            <li><a class="nav-drawer__link" href="/ministries/">Ministries</a></li>
+            <li><a class="nav-drawer__link" href="/videos/" aria-current="page">Watch</a></li>
+            <li><a class="nav-drawer__link" href="/give/">Give</a></li>
+            <li>
+              <details class="nav-drawer__details">
+                <summary class="nav-drawer__summary">More</summary>
+                <ul class="nav-drawer__sublist">
+                  <li><a class="nav-drawer__sublink" href="/christianity-explored/">Christianity Explored</a></li>
+                  <li><a class="nav-drawer__sublink" href="/translations/">Translations</a></li>
+                  <li><a class="nav-drawer__sublink" href="/missions/">Missions</a></li>
+                  <li><a class="nav-drawer__sublink" href="/privacy-policy/">Privacy Policy</a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-drawer__group">
+          <p class="nav-drawer__label">Sunday service</p>
+          <p class="nav-drawer__info">
+            Every Sunday at 10:00<br />
+            Oirschotsedijk 14B, 5651 GC Eindhoven<br />
+            <a href="https://www.google.com/maps/dir/?api=1&destination=International+Baptist+Church+Eindhoven" target="_blank" rel="noopener">Get directions</a>
+          </p>
+        </div>
+
+        <div class="nav-drawer__group">
+          <ul class="nav-drawer__social">
+            <li><a class="nav-drawer__social-link" href="https://www.facebook.com/IBC.Eindhoven/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a class="nav-drawer__social-link" href="https://www.instagram.com/ibceindhoven/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="nav-drawer__social-link" href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a class="nav-drawer__social-link" href="https://open.spotify.com/playlist/2Ptjc9S7eE4mcIfnjztyhn" target="_blank" rel="noopener">Spotify</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- Page title -->
+      <header class="page-header">
+        <div class="container">
+          <p class="section__label">Watch</p>
+          <h1 class="page-header__title">Videos</h1>
+          <p class="page-header__intro">
+            Missed a Sunday, or want to hear a sermon again? Watch our past services here. We stream the service live
+            on YouTube every Sunday at 10:00.
+          </p>
+          <div class="videos-header__actions">
+            <a
+              class="button button--accent"
+              href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw/live"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+              Watch live on YouTube<span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+            <a
+              class="link-arrow"
+              href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw"
+              target="_blank"
+              rel="noopener"
+            >Visit our channel<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Video list. MOCK: filled by js/video-list.js from js/mock-videos.js until YouTube is connected. -->
+      <section class="section section--surface videos" aria-labelledby="videos-title">
+        <div class="container">
+          <div class="section__header">
+            <div class="section__heading">
+              <p class="section__label" data-video-count aria-live="polite">Loading videos…</p>
+              <h2 class="section__title" id="videos-title" tabindex="-1">Services and sermons</h2>
+            </div>
+          </div>
+
+          <ul class="video-grid" role="list" data-video-list></ul>
+
+          <noscript>
+            <p>
+              The video list needs JavaScript. You can watch all our services on
+              <a href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw">our YouTube channel</a>.
+            </p>
+          </noscript>
+
+          <nav class="pagination" aria-label="Video pages" data-video-pagination hidden></nav>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Footer with newsletter -->
+    <footer class="site-footer">
+      <div class="site-footer__newsletter">
+        <div class="container site-footer__newsletter-inner">
+          <div>
+            <h2 class="site-footer__newsletter-title">Get the weekly church email</h2>
+            <p class="site-footer__newsletter-text">News, events and prayer requests, once a week.</p>
+          </div>
+          <!-- TODO: connect to the newsletter provider (open question 4). -->
+          <form class="site-footer__form" action="#" method="post">
+            <div class="form-field">
+              <label class="form-field__label" for="newsletter-email">Email address</label>
+              <input class="form-field__input" id="newsletter-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <button class="button button--accent" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="site-footer__main">
+        <div class="container">
+          <div class="site-footer__columns">
+            <div>
+              <img class="site-footer__logo" src="../images/logo-black.png" alt="IBC Eindhoven" width="555" height="199" loading="lazy" />
+              <p>Worshipping God – Building Believers – Sharing Jesus</p>
+            </div>
+
+            <nav aria-label="Footer">
+              <h2 class="site-footer__heading">Explore</h2>
+              <ul class="site-footer__list">
+                <li><a class="site-footer__link" href="/about/">About</a></li>
+                <li><a class="site-footer__link" href="/statement-of-faith/">Statement of Faith</a></li>
+                <li><a class="site-footer__link" href="/ministries/">Ministries</a></li>
+                <li><a class="site-footer__link" href="/videos/">Watch</a></li>
+                <li><a class="site-footer__link" href="/give/">Give</a></li>
+                <li><a class="site-footer__link" href="/christianity-explored/">Christianity Explored</a></li>
+                <li><a class="site-footer__link" href="/translations/">Translations</a></li>
+                <li><a class="site-footer__link" href="/missions/">Missions</a></li>
+                <li><a class="site-footer__link" href="/privacy-policy/">Privacy Policy</a></li>
+              </ul>
+            </nav>
+
+            <div>
+              <h2 class="site-footer__heading">Contact</h2>
+              <address class="site-footer__address">
+                Oirschotsedijk 14B<br />
+                5651 GC Eindhoven<br />
+                <a class="site-footer__link" href="mailto:info@ibc-eindhoven.com">info@ibc-eindhoven.com</a>
+              </address>
+            </div>
+
+            <div>
+              <h2 class="site-footer__heading">Follow</h2>
+              <ul class="site-footer__list">
+                <li><a class="site-footer__link" href="https://www.facebook.com/IBC.Eindhoven/" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a class="site-footer__link" href="https://www.instagram.com/ibceindhoven/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a class="site-footer__link" href="https://www.youtube.com/channel/UCniNf2Qt4T3aHlLk1KOausw" target="_blank" rel="noopener">YouTube</a></li>
+                <li><a class="site-footer__link" href="https://open.spotify.com/playlist/2Ptjc9S7eE4mcIfnjztyhn" target="_blank" rel="noopener">Spotify</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="site-footer__bottom">
+            © <span data-current-year>2026</span> International Baptist Church Eindhoven · ANBI registered
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
