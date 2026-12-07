@@ -1,0 +1,151 @@
+/* Videos page. Mobile first. */
+
+.videos-header__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-3);
+}
+
+/* Keep the list heading clear of the fixed header when paging scrolls to it. */
+.videos {
+  scroll-margin-top: var(--header-height);
+}
+
+.videos .section__title:focus {
+  outline: none;
+}
+
+/* Video grid: 1 → 2 (sm) → 4 (lg) columns, so 20 videos fill every row. */
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4) calc(var(--gutter) * 2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  height: 100%;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.video-card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+/* Thumbnail. MOCK: a coloured placeholder per series until YouTube supplies
+   real thumbnails (then an <img> with aspect-ratio 16 / 9 and object-fit: cover). */
+.video-card__thumb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--ibc-charcoal);
+  color: var(--color-on-dark);
+}
+
+.video-card__thumb--navy { background: var(--ibc-navy); }
+.video-card__thumb--olive { background: var(--ibc-olive); }
+.video-card__thumb--rust { background: var(--ibc-rust); }
+.video-card__thumb--plum { background: var(--ibc-plum); }
+.video-card__thumb--teal { background: #4f6b6b; }
+.video-card__thumb--charcoal { background: var(--ibc-charcoal); }
+
+.video-card__series {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  right: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-stretch: 125%;
+  font-weight: 800;
+  line-height: 1.2;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.video-card__play {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-accent-on-dark);
+  color: var(--color-dark);
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.video-card__play svg {
+  width: 22px;
+  height: 22px;
+  margin-left: 2px;
+}
+
+.video-card__duration {
+  position: absolute;
+  right: var(--space-1);
+  bottom: var(--space-1);
+  padding: 2px var(--space-1);
+  background: rgba(0, 0, 0, 0.75);
+  color: var(--color-on-dark);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.video-card__body {
+  display: grid;
+  gap: 2px;
+}
+
+.video-card__date {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.video-card__title {
+  color: var(--color-heading);
+  font-size: var(--text-base);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.video-card__meta {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+@media (hover: hover) {
+  .video-card:hover .video-card__title {
+    color: var(--color-accent-text);
+  }
+
+  .video-card:hover .video-card__play {
+    transform: scale(1.1);
+  }
+}
+
+@media (min-width: 480px) {
+  .video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .video-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

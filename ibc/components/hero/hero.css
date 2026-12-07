@@ -1,7 +1,9 @@
 /* Hero v1 (guidelines 6.4): one full-width image.
    The current cover image has text baked into it, so the hero keeps the
-   image's 16:9 shape (never cropping the text) and is capped at the screen
-   height. With per-breakpoint crops it can become full-screen everywhere. */
+   image's 16:9 shape and is capped at the screen height: full screen on
+   small and medium screens. From xl it is capped lower (75% of the screen),
+   which trims only the top and bottom of the image; the baked text sits in
+   the vertical middle, so it always stays visible. */
 .hero {
   position: relative;
   aspect-ratio: 16 / 9;
@@ -20,5 +22,12 @@
 
 .hero__image {
   object-fit: cover;
-  object-position: center;
+  object-position: 50% 15%;
+}
+
+@media (min-width: 1270px) {
+  .hero {
+    max-height: 75vh;
+    max-height: 75svh;
+  }
 }
